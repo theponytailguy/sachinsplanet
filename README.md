@@ -1,22 +1,34 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Sachin — Building ideas into useful software. AI workflows, interactive learning, and web experiments." width="100%" />
-</p>
+# Hi, I'm Sachin — @theponytailguy
 
-# Hi, I'm Sachin.
+**Student · AI workflow tools · Interactive learning · Web experiments**
 
-I'm a student who learns by building. I make tools that take repetitive work off your hands and help complex topics become easier to explore.
+I learn by building practical software: tools that reduce repetitive work and make complex topics easier to explore. My projects span browser extensions, developer tooling, learning apps, and interactive experiences for the web.
 
-My projects span AI workflow automation, developer tooling, and interactive learning. I use AI coding tools as part of my process, with an increasing focus on clear specifications, testing, and reliable behavior.
+I use AI coding tools as part of my process, with a growing focus on clear specifications, useful documentation, testing, and reliable behavior.
 
-## Start here
+[Portfolio — in progress](https://ponytail.tech) · [Explore my repositories](https://github.com/theponytailguy?tab=repositories)
 
-| Project | What it's for |
-| --- | --- |
-| **[Jarvistark](https://github.com/sachinsplanet/Jarvistark)** | A Codex plugin that turns a rough app idea into reviewed requirements, implementation tasks, and coding-agent context, with recorded check evidence. |
-| **[QPrompter](https://github.com/sachinsplanet/qprompter)** | A browser extension for queuing prompts and running them sequentially in AI chat interfaces, with response monitoring and configurable delays. |
-| **[DSPro](https://github.com/sachinsplanet/DSpro)** | An interactive introduction to data science and its career paths, built to help students find a starting point. |
-| **[SparrowSQL](https://github.com/sachinsplanet/sparrowSQL)** | Hands-on SQL practice with guided exercises, a query playground, and database schema exploration. |
-| **[3D Book](https://github.com/sachinsplanet/3dbook)** | A digital reading experiment exploring PDF books through a tactile, 3D page-turning experience. |
+## Featured projects
+
+| Project | What I'm building | Explore |
+| --- | --- | --- |
+| **[QPrompter](https://github.com/theponytailguy/qprompter)** | A Chrome extension for queued AI chat prompts, reusable templates, and response-aware scheduling. | [Source and installation](https://github.com/theponytailguy/qprompter#quick-start) |
+| **[Blink Recall](https://github.com/theponytailguy/blink-recall-downloads)** | An Android recall timer and stopwatch with an optional floating widget. | [Beta downloads](https://github.com/theponytailguy/blink-recall-downloads/releases) |
+| **[Jarvistark](https://github.com/theponytailguy/Jarvistark)** | Coding-agent tooling that turns app ideas into reviewed specifications and executable tasks, with recorded verification evidence. | [Documentation](https://github.com/theponytailguy/Jarvistark#readme) |
+| **[SparrowSQL](https://github.com/theponytailguy/sparrowSQL)** | An interactive SQL learning prototype with guided practice, a query playground, and schema exploration. | [Project and setup notes](https://github.com/theponytailguy/sparrowSQL#readme) |
+| **[DSPro](https://github.com/theponytailguy/DSpro)** | An interactive introduction to data science, career paths, and the skills students can explore. | [Project and local setup](https://github.com/theponytailguy/DSpro#readme) |
+| **[3D Book](https://github.com/theponytailguy/3dbook)** | A reading prototype exploring PDFs through 3D page turns and a simpler 2D reader. | [Project and local setup](https://github.com/theponytailguy/3dbook#readme) |
+
+## More work
+
+- **[StudySprint](https://github.com/theponytailguy/Studysprint):** a demo stationery storefront exploring product browsing, shopping carts, and simulated checkout.
+- **QPrompter websites:** [landing page](https://github.com/theponytailguy/qprompter-page) and [interactive demo site](https://github.com/theponytailguy/qprompter-site), with their relationship to the extension documented in each repository.
+
+## Tools in my projects
+
+**TypeScript · JavaScript · React · Next.js · Vite · Tailwind CSS · Chrome Extensions (Manifest V3)**
+
+I'm developing these skills through projects and sharing the work as it evolves. Each repository documents its own setup, current scope, and limitations.
 
 ## What I'm working toward
 
@@ -24,14 +36,6 @@ My projects span AI workflow automation, developer tooling, and interactive lear
 - **Learning through interaction:** let people try, inspect, and understand.
 - **Better foundations:** improve documentation, accessibility, tests, and recovery when things fail.
 
-## Tools in my projects
+## Feedback
 
-**TypeScript · JavaScript · React · Next.js · Vite · Tailwind CSS · Chrome Extensions (Manifest V3)**
-
-I'm developing these skills through projects and sharing the work as it evolves.
-
-## Get involved
-
-Found a bug or have a concrete improvement? Open an issue in the relevant repository with what you tried and what you expected. Feedback from people actually using the projects is especially helpful.
-
-[Explore my repositories →](https://github.com/sachinsplanet?tab=repositories)
+Found a bug or have a concrete improvement? Open an issue in the relevant repository with what you tried and what you expected. Feedback from people using the projects helps guide the next iteration.
