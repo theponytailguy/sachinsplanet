@@ -1,28 +1,28 @@
-# Hi, I'm Sachin — @theponytailguy
+# Sachin Gupta · AI tools and interactive learning projects
 
-**Student · AI workflow tools · Interactive learning · Web experiments**
+I’m a data science student building tools for repetitive work and small experiments that make a subject easier to understand. If you have a few minutes, try a prompt queue or run a SQL query below.
 
-I learn by building practical software: tools that reduce repetitive work and make complex topics easier to explore. My projects span browser extensions, developer tooling, learning apps, and interactive experiences for the web.
+[GitHub @theponytailguy](https://github.com/theponytailguy) · [All repositories](https://github.com/theponytailguy?tab=repositories)
 
-I use AI coding tools as part of my process, with a growing focus on clear specifications, useful documentation, testing, and reliable behavior.
+## Automate a workflow
 
-[Portfolio — in progress](https://ponytail.tech) · [Explore my repositories](https://github.com/theponytailguy?tab=repositories)
+- **[QPrompter](https://github.com/theponytailguy/qprompter)** queues prompts in the Chrome side panel for ChatGPT, Claude and Gemini. [Try a simulated code review](https://theponytailguy.github.io/qprompter-site/#demo), [download a sample workflow](https://qprompter-page.vercel.app/#how-it-works) or [install the extension](https://github.com/theponytailguy/qprompter#quick-start).
+- **[JarviStark](https://github.com/theponytailguy/Jarvistark)** turns a feature request into a plan and acceptance tests for Codex, Claude Code or Cursor. [Try the browser planner](https://theponytailguy.github.io/Jarvistark/demo/) or [see how to verify a fix](https://theponytailguy.github.io/Jarvistark/guides/verify-ai-code/).
 
-## Featured projects
+## Study and practice
 
-| Project | What I'm building | Explore |
-| --- | --- | --- |
-| **[QPrompter](https://github.com/theponytailguy/qprompter)** | A Chrome extension for queued AI chat prompts, reusable templates, and response-aware scheduling. | [Source and installation](https://github.com/theponytailguy/qprompter#quick-start) |
-| **[Blink Recall](https://github.com/theponytailguy/blink-recall-downloads)** | An Android recall timer and stopwatch with an optional floating widget. | [Beta downloads](https://github.com/theponytailguy/blink-recall-downloads/releases) |
-| **[Jarvistark](https://github.com/theponytailguy/Jarvistark)** | Coding-agent tooling that turns app ideas into reviewed specifications and executable tasks, with recorded verification evidence. | [Documentation](https://github.com/theponytailguy/Jarvistark#readme) |
-| **[SparrowSQL](https://github.com/theponytailguy/sparrowSQL)** | An interactive SQL learning prototype with guided practice, a query playground, and schema exploration. | [Project and setup notes](https://github.com/theponytailguy/sparrowSQL#readme) |
-| **[DSPro](https://github.com/theponytailguy/DSpro)** | An interactive introduction to data science, career paths, and the skills students can explore. | [Project and local setup](https://github.com/theponytailguy/DSpro#readme) |
-| **[3D Book](https://github.com/theponytailguy/3dbook)** | A reading prototype exploring PDFs through 3D page turns and a simpler 2D reader. | [Project and local setup](https://github.com/theponytailguy/3dbook#readme) |
+| Project | What you can try |
+| --- | --- |
+| [SparrowSQL](https://github.com/theponytailguy/sparrowSQL) | [Filter and sort student scores](https://github.com/theponytailguy/sparrowSQL#try-a-sql-query) in a local SQLite playground. |
+| [DSpro](https://github.com/theponytailguy/DSpro) | [Explore seven data science careers](https://dspro.vercel.app/) and compare their tools and daily tasks. |
+| [Blink Recall](https://github.com/theponytailguy/blink-recall-downloads) | [Try an active recall exercise](https://theponytailguy.github.io/blink-recall-downloads/#routine) or [get the offline Android timer](https://theponytailguy.github.io/blink-recall-downloads/#download). |
 
-## More work
+## Explore a web experiment
 
-- **[StudySprint](https://github.com/theponytailguy/Studysprint):** a demo stationery storefront exploring product browsing, shopping carts, and simulated checkout.
-- **QPrompter websites:** [landing page](https://github.com/theponytailguy/qprompter-page) and [interactive demo site](https://github.com/theponytailguy/qprompter-site), with their relationship to the extension documented in each repository.
+- **[3DBook](https://github.com/theponytailguy/3dbook)** lets you [turn the pages of an illustrated book](https://3dbook-murex.vercel.app/read/the-architecture-of-light) in a Three.js reading room.
+- **[StudySprint](https://github.com/theponytailguy/Studysprint)** lets you [build a stationery kit](https://studysprintecom.vercel.app/#builder) and try a simulated checkout with fictional details.
+
+The two QPrompter sites have separate sources for the [installation guide and samples](https://github.com/theponytailguy/qprompter-page) and the [interactive demo](https://github.com/theponytailguy/qprompter-site).
 
 ## Tools in my projects
 
@@ -30,11 +30,7 @@ I use AI coding tools as part of my process, with a growing focus on clear speci
 
 I'm developing these skills through projects and sharing the work as it evolves. Each repository documents its own setup, current scope, and limitations.
 
-## What I'm working toward
-
-- **Useful automation:** reduce the repeated steps between an idea and a finished task.
-- **Learning through interaction:** let people try, inspect, and understand.
-- **Better foundations:** improve documentation, accessibility, tests, and recovery when things fail.
+[Portfolio in progress](https://ponytail.tech)
 
 ## Feedback
 
